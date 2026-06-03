@@ -263,24 +263,26 @@ export const HomePage = () => {
               <div className='absolute inset-x-0 top-0 h-[28vh] md:hidden bg-linear-to-b from-black/85 via-black/45 to-transparent z-15 pointer-events-none'></div>
 
               {/* Texto izquierda - headline con outcomes */}
-              <div ref={heroLeftTextRef} className='absolute left-6 md:left-16 top-28 md:top-auto md:bottom-32 z-20 max-w-[90vw]'>
+              <div ref={heroLeftTextRef} className='absolute left-6 md:left-16 top-28 md:top-auto md:bottom-32 z-20 max-w-[90vw] md:max-w-[55vw]'>
                 <h2 className='hero-split text-white title uppercase leading-none font-bold tracking-tight' style={{ fontSize: 'clamp(2rem, 8vw, 6rem)' }}>
-                  Marketing<br />
-                  <span className='inline-flex items-baseline gap-2 md:gap-4'>
-                    <span>que</span>
-                    <RotatingText
-                      texts={['convierte', 'escala', 'vende', 'automatiza']}
-                      mainClassName='text-[#A855F7] overflow-hidden'
-                      staggerFrom='last'
-                      initial={{ y: '100%' }}
-                      animate={{ y: 0 }}
-                      exit={{ y: '-120%' }}
-                      staggerDuration={0.025}
-                      splitLevelClassName='overflow-hidden pb-2'
-                      transition={{ type: 'spring', damping: 30, stiffness: 400 }}
-                      rotationInterval={2500}
-                    />
-                  </span>
+                  <RotatingText
+                    texts={[
+                      'El marketing atrae',
+                      'Los sistemas convierten',
+                      'La automatización escala',
+                      'Los datos guían decisiones',
+                      'No falla el marketing, faltan sistemas',
+                    ]}
+                    mainClassName='text-[#A855F7] overflow-hidden'
+                    staggerFrom='last'
+                    initial={{ y: '100%' }}
+                    animate={{ y: 0 }}
+                    exit={{ y: '-120%' }}
+                    staggerDuration={0.015}
+                    splitLevelClassName='overflow-hidden pb-2'
+                    transition={{ type: 'spring', damping: 30, stiffness: 400 }}
+                    rotationInterval={3200}
+                  />
                 </h2>
               </div>
 
@@ -289,12 +291,12 @@ export const HomePage = () => {
                 {/* Eyebrow */}
                 <div className='flex items-center gap-2'>
                   <span className='w-2 h-2 rounded-full bg-[#A855F7] animate-pulse'></span>
-                  <span className='text-white/60 text-[11px] tracking-[0.3em] uppercase'>Agencia digital · Bolivia</span>
+                  <span className='text-white/60 text-[11px] tracking-[0.3em] uppercase'>Estrategia · Marketing · Tecnología</span>
                 </div>
 
                 {/* Subtítulo - qué hacen + para quién */}
                 <p className='text-white/80 text-base leading-relaxed'>
-                  Marketing, automatización y chatbots con IA para <span className='text-white font-semibold'>PyMEs y emprendedores</span> que quieren atraer más clientes y escalar sin perder el control.
+                  Construimos <span className='text-white font-semibold'>sistemas de crecimiento</span> con marketing, automatización e inteligencia artificial para empresas que quieren escalar de verdad.
                 </p>
 
                 {/* CTA primario destacado */}
@@ -335,7 +337,7 @@ export const HomePage = () => {
                   <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase title'>+50 empresas confían en nosotros</span>
                 </div>
                 <span className='text-white/30 text-[11px] tracking-[0.3em] uppercase hidden md:inline'>
-                  Bolivia · LATAM
+                  Perú · LATAM
                 </span>
               </motion.div>
 
@@ -348,10 +350,10 @@ export const HomePage = () => {
                 transition={{ duration: 0.7 }}
               >
                 <h2 className='text-white title uppercase leading-[0.9]' style={{ fontSize: 'clamp(2rem, 3.8vw, 3.75rem)' }}>
-                  Cinco años construyendo<br />marcas que <span className='text-[#A855F7]'>no improvisan</span>.
+                  Cinco años construyendo<br />empresas que <span className='text-[#A855F7]'>no improvisan</span>.
                 </h2>
                 <p className='text-white/60 text-base leading-relaxed max-w-md md:justify-self-end'>
-                  Trabajamos con fundadores, CMOs y equipos de marketing que necesitan resultados medibles, no promesas. Cada proyecto se mide en clientes nuevos, ventas y horas que tu equipo recupera.
+                  Más que una agencia, funcionamos como un socio estratégico en marketing y tecnología. Nos involucramos en la operación para construir empresas más sólidas, eficientes y preparadas para crecer.
                 </p>
               </motion.div>
 
@@ -407,6 +409,15 @@ export const HomePage = () => {
                   transition={{ duration: 0.5, delay: 0.55, ease: "easeOut" }}
                   style={{ originX: 0.5 }}
                 />
+                <motion.p
+                  className='text-white/60 text-base md:text-lg leading-relaxed text-center max-w-2xl mx-auto mt-6'
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-80px' }}
+                  transition={{ duration: 0.6, delay: 0.6 }}
+                >
+                  Casos donde marketing y operación trabajan en la misma dirección.
+                </motion.p>
               </div>
 
               {/* Grid de proyectos — 1 por categoría */}
@@ -527,12 +538,12 @@ export const HomePage = () => {
                 {/* Eyebrow consistente */}
                 <div className='flex items-center gap-3'>
                   <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-                  <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Servicios</span>
+                  <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Infraestructura</span>
                 </div>
 
                 {/* Statement principal */}
                 <h2 className='text-white title uppercase leading-none max-w-4xl' style={{ fontSize: 'clamp(1.75rem, 3.2vw, 3.25rem)' }}>
-                  Cada servicio existe para una sola cosa: hacer que tu negocio venda más, escale más rápido y dependa menos de vos.
+                  Estrategia, marketing y tecnología trabajando como un solo sistema.
                 </h2>
               </motion.div>
 
@@ -540,27 +551,27 @@ export const HomePage = () => {
               <div className='flex flex-col'>
                 {[
                   {
-                    title: "Webs que convierten",
+                    title: "Experiencia Web",
                     image: asset("src/assets/web.jpg"),
                     tags: ["Landing Pages", "E-commerce", "UI/UX", "Velocidad"]
                   },
                   {
-                    title: "Anuncios que venden",
+                    title: "Anuncios y Performance",
                     image: asset("src/assets/ads.jpg"),
                     tags: ["Google Ads", "Meta Ads", "Optimización", "ROI"]
                   },
                   {
-                    title: "Contenido que conecta",
+                    title: "Contenido y Posicionamiento",
                     image: asset("src/assets/redes.jpg"),
                     tags: ["Estrategia", "Community", "Reportes", "Calendarios"]
                   },
                   {
-                    title: "Automatización con IA",
+                    title: "Sistemas y Automatización",
                     image: asset("src/assets/marketign.jpg"),
                     tags: ["Chatbots", "Flujos", "CRM", "Integraciones"]
                   },
                   {
-                    title: "Marca memorable",
+                    title: "Identidad de Marca",
                     image: asset("src/assets/redes.jpg"),
                     tags: ["Logo", "Sistema Visual", "Tono de Voz", "Brand Book"]
                   },
@@ -611,13 +622,13 @@ export const HomePage = () => {
                 <div className='relative flex flex-col gap-4 max-w-xl'>
                   <div className='flex items-center gap-2'>
                     <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-                    <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Empezá hoy</span>
+                    <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Conversación estratégica</span>
                   </div>
                   <h3 className='text-white title uppercase leading-[0.9]' style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}>
-                    ¿Listo para que tu<br />negocio escale solo?
+                    Hablemos de tu<br />crecimiento.
                   </h3>
                   <p className='text-white/60 text-sm max-w-md'>
-                    15 minutos. Sin compromiso. Te decimos exactamente qué necesita tu negocio para crecer.
+                    Entendemos cómo funciona tu negocio antes de proponer cómo hacerlo crecer.
                   </p>
                 </div>
 
@@ -625,7 +636,7 @@ export const HomePage = () => {
                   href="#contacto"
                   className='relative group inline-flex items-center gap-3 bg-[#A855F7] hover:bg-white text-black font-semibold py-4 pl-7 pr-3 rounded-full transition-colors text-sm shrink-0'
                 >
-                  <span>Agendá una llamada</span>
+                  <span>Agendar diagnóstico</span>
                   <span className='w-10 h-10 bg-black group-hover:bg-[#A855F7] rounded-full flex items-center justify-center transition-colors'>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="w-4 h-4 text-[#A855F7] group-hover:text-black transition-colors" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14m-6-6l6 6-6 6"/>
@@ -651,16 +662,16 @@ export const HomePage = () => {
                     <span className='text-white/50 text-xs tracking-[0.25em] uppercase'>Proceso</span>
                   </div>
                   <h2 className='text-white title leading-[0.9]' style={{ fontSize: 'clamp(2rem, 4vw, 4.5rem)' }}>
-                    Cómo<br />trabajamos
+                    Cómo<br />construimos
                   </h2>
                   <p className='text-white/50 text-sm leading-relaxed mt-6 max-w-xs'>
-                    Cuatro pasos claros. Sin sorpresas, sin demoras. De la idea al crecimiento.
+                    Un proceso diseñado para entender, construir y escalar con estructura.
                   </p>
                   <a href="#contacto" className='mt-8 inline-flex items-center gap-2 text-white hover:text-[#A855F7] transition-colors text-sm'>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="w-4 h-4 text-[#A855F7]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <polyline points="9 18 15 12 9 6"/>
                     </svg>
-                    <span className='font-semibold'>Hablemos</span>
+                    <span className='font-semibold'>Explorar crecimiento</span>
                   </a>
                 </div>
 
@@ -674,7 +685,7 @@ export const HomePage = () => {
                       num: '01',
                       title: 'Descubrir',
                       icon: Compass,
-                      desc: 'Entendemos tu negocio, tu cliente y qué te frena.',
+                      desc: 'Entendemos tu negocio, tu cliente y qué está frenando el crecimiento.',
                       items: [
                         'Diagnóstico estratégico',
                         'Análisis de competencia',
@@ -685,7 +696,7 @@ export const HomePage = () => {
                       num: '02',
                       title: 'Diseñar',
                       icon: Wand2,
-                      desc: 'Convertimos la estrategia en piezas que comunican y venden.',
+                      desc: 'Transformamos la estrategia en estructuras preparadas para ejecutarse y crecer.',
                       items: [
                         'Identidad y mensajes',
                         'Wireframes y prototipos',
@@ -779,7 +790,7 @@ export const HomePage = () => {
                   <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Si esto te suena familiar</span>
                 </div>
                 <h2 className='text-white title uppercase leading-[0.9]' style={{ fontSize: 'clamp(2rem, 4vw, 4rem)' }}>
-                  Lo arreglamos
+                  Identificamos el problema.<br />Construimos la solución.
                 </h2>
               </motion.div>
 
@@ -787,19 +798,19 @@ export const HomePage = () => {
               <div className='flex flex-col items-stretch md:items-center gap-8 md:gap-10 max-w-md md:max-w-none mx-auto'>
                 {[
                   {
-                    problem: '¿Anuncios que queman presupuesto?',
+                    problem: '¿Publicidad sin estructura?',
                     img: asset('src/assets/ads.jpg'),
-                    solution: 'Los volvemos rentables.',
+                    solution: 'La convertimos en performance medible.',
                   },
                   {
-                    problem: '¿Equipo saturado de tareas manuales?',
+                    problem: '¿Operaciones lentas y manuales?',
                     img: asset('src/assets/web.jpg'),
-                    solution: 'Las automatizamos.',
+                    solution: 'Las optimizamos con sistemas y automatización.',
                   },
                   {
-                    problem: '¿Web que no convierte visitas?',
+                    problem: '¿Webs que no generan oportunidades?',
                     img: asset('src/assets/redes.jpg'),
-                    solution: 'La transformamos en máquina de leads.',
+                    solution: 'Las optimizamos para crecer.',
                   },
                 ].map((row, i) => (
                   <motion.div
@@ -835,7 +846,7 @@ export const HomePage = () => {
                   href="#contacto"
                   className='group inline-flex items-center gap-3 bg-[#A855F7] hover:bg-white text-black font-semibold py-3 pl-6 pr-2 rounded-full transition-colors text-sm'
                 >
-                  <span>Contame tu caso</span>
+                  <span>Agendar diagnóstico</span>
                   <span className='w-9 h-9 bg-black group-hover:bg-[#A855F7] rounded-full flex items-center justify-center transition-colors'>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="w-4 h-4 text-[#A855F7] group-hover:text-black transition-colors" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14m-6-6l6 6-6 6"/>
@@ -843,7 +854,7 @@ export const HomePage = () => {
                   </span>
                 </a>
                 <span className='text-white/40 text-[10px] tracking-[0.25em] uppercase'>
-                  Diagnóstico gratuito · 15 min
+                  Conversación estratégica inicial
                 </span>
               </motion.div>
 
@@ -866,21 +877,23 @@ export const HomePage = () => {
               >
                 <div className='flex items-center gap-3'>
                   <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-                  <span className='text-white/50 text-xs tracking-[0.3em] uppercase'>Resultados</span>
+                  <span className='text-white/50 text-xs tracking-[0.3em] uppercase'>Trayectoria</span>
                 </div>
-                <h2 className='text-white title uppercase leading-[0.85]' style={{ fontSize: 'clamp(3rem, 7vw, 8rem)' }}>
-                  Números<br />que hablan
+                <h2 className='text-white title uppercase leading-[0.85]' style={{ fontSize: 'clamp(2.5rem, 6vw, 7rem)' }}>
+                  Experiencia que respalda<br />cada decisión
                 </h2>
               </motion.div>
 
               {/* Stats: 4 columnas con números enormes + dividers verticales */}
               <div className='grid grid-cols-2 md:grid-cols-4 border-t border-white/10'>
                 {[
-                  { num: '+50', label: 'Proyectos' },
-                  { num: '98%', label: 'Satisfacción' },
-                  { num: '+30', label: 'Marcas' },
-                  { num: '3×', label: 'Crecimiento' },
-                ].map((stat, i) => (
+                  { num: '+100', label: 'Empresas acompañadas' },
+                  { num: '5', label: 'Años construyendo sistemas de crecimiento' },
+                  { num: '+30', label: 'Proyectos activos' },
+                  { num: 'Perú · LATAM', label: 'Operación regional' },
+                ].map((stat, i) => {
+                  const isText = !/\d/.test(stat.num)
+                  return (
                   <motion.div
                     key={i}
                     className='pt-8 md:pt-12 pb-2 px-4 md:px-8 first:pl-0 flex flex-col gap-6 md:gap-10 border-l border-white/10 first:border-l-0 nth-3:border-l-0 nth-3:md:border-l'
@@ -890,12 +903,13 @@ export const HomePage = () => {
                     transition={{ duration: 0.6, delay: i * 0.1 }}
                   >
                     <span className='text-white/30 text-[11px] tracking-[0.3em]'>0{i + 1}</span>
-                    <h3 className='text-white title leading-[0.85] tabular-nums' style={{ fontSize: 'clamp(4rem, 11vw, 13rem)' }}>
+                    <h3 className='text-white title leading-[0.85] tabular-nums' style={{ fontSize: isText ? 'clamp(1.5rem, 3.5vw, 3rem)' : 'clamp(4rem, 11vw, 13rem)' }}>
                       <CountUp value={stat.num} delay={i * 0.1} />
                     </h3>
                     <p className='text-white/50 text-xs uppercase tracking-[0.25em] mt-auto'>{stat.label}</p>
                   </motion.div>
-                ))}
+                  )
+                })}
               </div>
 
             </div>
@@ -924,9 +938,9 @@ export const HomePage = () => {
 
                 {/* Texto bottom-left */}
                 <div className='absolute bottom-6 md:bottom-14 left-6 md:left-14 right-6 md:right-auto'>
-                  <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Contacta con nosotros</span>
+                  <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Contacto</span>
                   <h2 className='text-white title uppercase leading-[0.9] mt-3' style={{ fontSize: 'clamp(2rem, 7vw, 8rem)' }}>
-                    Haz que el tuyo<br />cobre vida
+                    El crecimiento<br />no se improvisa.
                   </h2>
                 </div>
 
@@ -935,7 +949,7 @@ export const HomePage = () => {
                   href="#contacto"
                   className='hidden md:inline-flex absolute bottom-14 right-14 group items-center gap-3 bg-[#A855F7] text-black font-semibold py-4 px-8 rounded-full hover:bg-white transition-colors duration-300'
                 >
-                  <span>Empezá tu proyecto</span>
+                  <span>Hablemos de tu crecimiento</span>
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M7 17L17 7M7 7h10v10"/>
                   </svg>

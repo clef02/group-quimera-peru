@@ -275,14 +275,20 @@ export const ProyectosPage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <h1
-              className='title uppercase leading-[0.85] text-white'
-              style={{ fontSize: 'clamp(4rem, 12vw, 14rem)' }}
-            >
-              Proyectos<span className='text-[#A855F7]'>.</span>
-            </h1>
+            <div className='flex flex-col gap-4'>
+              <div className='flex items-center gap-2'>
+                <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
+                <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Casos reales</span>
+              </div>
+              <h1
+                className='title uppercase leading-[0.85] text-white'
+                style={{ fontSize: 'clamp(4rem, 12vw, 14rem)' }}
+              >
+                Proyectos<span className='text-[#A855F7]'>.</span>
+              </h1>
+            </div>
             <p className='text-white/60 text-sm max-w-xs leading-relaxed md:text-right'>
-              Desde branding hasta sistemas digitales, cada proyecto está diseñado para generar impacto medible.
+              Soluciones construidas para resolver problemas reales de negocio.
             </p>
           </motion.div>
 
@@ -416,18 +422,21 @@ export const ProyectosPage = () => {
 
             {/* Texto + CTA — apilados en mobile, esquinas opuestas en desktop */}
             <div className='absolute inset-x-0 bottom-0 flex flex-col gap-6 p-6 md:p-14 md:flex-row md:items-end md:justify-between'>
-              <div>
-                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Contacta con nosotros</span>
-                <h2 className='text-white title uppercase leading-[0.9] mt-3' style={{ fontSize: 'clamp(3rem, 7vw, 8rem)' }}>
-                  Haz que el tuyo<br />cobre vida
+              <div className='max-w-2xl'>
+                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Diagnóstico estratégico</span>
+                <h2 className='text-white title uppercase leading-[0.9] mt-3' style={{ fontSize: 'clamp(2.5rem, 6vw, 7rem)' }}>
+                  Descubre qué está frenando<br />tu crecimiento.
                 </h2>
+                <p className='text-white/70 text-sm md:text-base leading-relaxed mt-5 max-w-md'>
+                  En una llamada de 15 minutos identificamos oportunidades, cuellos de botella y el siguiente paso más rentable para tu negocio.
+                </p>
               </div>
 
               <a
                 href='#contacto'
                 className='group inline-flex items-center gap-3 bg-[#A855F7] text-black font-semibold py-4 px-8 rounded-full hover:bg-white transition-colors duration-300 w-fit shrink-0'
               >
-                <span>Empezá tu proyecto</span>
+                <span>Agendá tu diagnóstico</span>
                 <ArrowUpRight className='w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1' strokeWidth={2.5} />
               </a>
             </div>

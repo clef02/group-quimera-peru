@@ -88,13 +88,13 @@ export const ServicesPage = () => {
         {/* ========== HERO ========== */}
         <PageHero
           ghostText='SERVICIOS'
-          eyebrowLeft='Catálogo · 5 servicios'
-          eyebrowRight='2025 — Quimera Group'
+          eyebrowLeft='Soluciones de crecimiento'
+          eyebrowRight='2026 — Quimera Group'
           titleLine1='Sistemas que'
           titleLine2='hacen crecer'
           video={{ src: ttecnologicoVideo, label: 'NUESTRO STACK' }}
-          subtitle={'Marketing, automatización y desarrollo en un solo sistema.\nSin agencias múltiples. Sin caos.'}
-          ctaText='Agendá una llamada gratuita'
+          subtitle={'Estrategia, marketing y tecnología integradas para ayudar a empresas que quieren crecer con estructura, control y resultados medibles.\nCinco servicios conectados para construir un sistema de crecimiento completo.'}
+          ctaText='Agendar diagnóstico estratégico'
           ctaHref='#contacto'
           marqueeItems={['Webs que convierten', 'Anuncios que venden', 'Contenido que conecta', 'Automatización con IA', 'Marca memorable']}
         />
@@ -118,15 +118,15 @@ export const ServicesPage = () => {
               <span className='text-[#A855F7]'>Falla por falta de sistemas.</span>
             </h2>
             <p className='text-white/60 text-base max-w-2xl leading-relaxed'>
-              Cuando la estrategia, la tecnología y los procesos no están conectados, crecer se vuelve caótico. Lo arreglamos con un solo sistema.
+              Cuando marketing, ventas y operación trabajan por separado, el crecimiento se vuelve impredecible. Diseñamos sistemas que conectan todo.
             </p>
           </motion.div>
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4'>
             {[
-              { icon: Compass, title: 'Marketing sin dirección', desc: 'Acciones aisladas sin impacto medible.' },
+              { icon: Compass, title: 'Estrategia sin dirección', desc: 'Acciones aisladas sin impacto medible.' },
               { icon: Unplug, title: 'Tecnología desconectada', desc: 'Herramientas que no se hablan entre sí.' },
-              { icon: BatteryWarning, title: 'Equipos saturados', desc: 'Mucho esfuerzo, pocos resultados.' },
+              { icon: BatteryWarning, title: 'Operación saturada', desc: 'Mucho esfuerzo, pocos resultados.' },
               { icon: Settings, title: 'Procesos manuales', desc: 'Tu empresa depende de tareas repetitivas.' },
             ].map((p, i) => {
               const Icon = p.icon
@@ -229,7 +229,7 @@ export const ServicesPage = () => {
                 num: '03',
                 icon: MessageSquare,
                 title: 'Contenido que conecta',
-                benefit: 'Construimos audiencia y la convertimos en ventas.',
+                benefit: 'Conectamos con tu audiencia para acelerar la decisión de compra.',
                 desc: 'Estrategia de contenido, gestión de redes sociales y producción audiovisual que genera comunidad real y vende mientras dormís.',
                 deliverables: ['Estrategia editorial', 'Calendarios mensuales', 'Diseño de posts', 'Community management', 'Producción de video', 'Reportes de engagement'],
                 image: asset('src/assets/redes.jpg'),
@@ -248,7 +248,7 @@ export const ServicesPage = () => {
                 num: '05',
                 icon: Sparkles,
                 title: 'Marca memorable',
-                benefit: 'Que te elijan, te recuerden y vuelvan.',
+                benefit: 'La confianza se construye antes de la primera venta.',
                 desc: 'Identidad visual completa, sistema de marca y comunicación que diferencia, posiciona y construye valor a largo plazo.',
                 deliverables: ['Logo y sistema visual', 'Brand book completo', 'Tono de voz', 'Aplicaciones', 'Mockups y assets', 'Guidelines de uso'],
                 image: asset('src/assets/marketign.jpg'),
@@ -346,13 +346,13 @@ export const ServicesPage = () => {
             <div className='relative flex flex-col gap-4 max-w-xl'>
               <div className='flex items-center gap-2'>
                 <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-                <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Empezá hoy</span>
+                <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Diagnóstico estratégico</span>
               </div>
               <h3 className='text-white title uppercase leading-[0.9]' style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}>
-                ¿Cuál de estos servicios<br />necesitás primero?
+                Descubramos qué necesita<br />tu negocio para crecer.
               </h3>
               <p className='text-white/60 text-sm max-w-md'>
-                Te ayudamos a identificar exactamente qué pieza falta en tu sistema. 15 minutos. Sin compromiso.
+                Analizamos tu situación y te mostramos cuál es el cuello de botella que está frenando tu crecimiento.
               </p>
             </div>
 
@@ -360,7 +360,7 @@ export const ServicesPage = () => {
               href='#contacto'
               className='relative group inline-flex items-center gap-3 bg-[#A855F7] hover:bg-white text-black font-semibold py-4 pl-7 pr-3 rounded-full transition-all duration-300 text-sm shrink-0 shadow-lg shadow-[#A855F7]/20 hover:shadow-[#A855F7]/0'
             >
-              <span>Agendá una llamada</span>
+              <span>Agendá un diagnóstico</span>
               <span className='w-10 h-10 bg-black group-hover:bg-[#A855F7] rounded-full flex items-center justify-center transition-colors'>
                 <ArrowRight className='w-4 h-4 text-[#A855F7] group-hover:text-black transition-colors' strokeWidth={2.5} />
               </span>
@@ -387,7 +387,7 @@ export const ServicesPage = () => {
               Cómo trabajamos
             </h2>
             <p className='text-white/60 text-base max-w-2xl'>
-              Cuatro pasos claros. Sin sorpresas, sin demoras. De la idea al crecimiento.
+              Diagnosticamos, diseñamos, construimos y optimizamos para que tu negocio crezca con estructura.
             </p>
           </motion.div>
 
@@ -409,8 +409,8 @@ export const ServicesPage = () => {
             <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-6 relative'>
               {[
                 { icon: Compass, num: '01', title: 'Diagnóstico', desc: 'Detectamos fricciones y oportunidades reales de crecimiento.' },
-                { icon: Wand2, num: '02', title: 'Estrategia', desc: 'Diseñamos un plan estructural alineado a tus objetivos.' },
-                { icon: Code2, num: '03', title: 'Construcción', desc: 'Implementamos la infraestructura para soportar el crecimiento.' },
+                { icon: Wand2, num: '02', title: 'Estrategia', desc: 'Diseñamos la hoja de ruta que conecta objetivos, marketing y tecnología.' },
+                { icon: Code2, num: '03', title: 'Construcción', desc: 'Construimos e implementamos los sistemas que impulsan tu crecimiento.' },
                 { icon: TrendingUp, num: '04', title: 'Escalamiento', desc: 'Optimizamos, automatizamos y expandimos lo que funciona.' },
               ].map((step, i) => {
                 const Icon = step.icon
@@ -475,17 +475,20 @@ export const ServicesPage = () => {
             {/* Texto + CTA — apilados en mobile, esquinas opuestas en desktop */}
             <div className='absolute inset-x-0 bottom-0 flex flex-col gap-6 p-6 md:p-14 md:flex-row md:items-end md:justify-between'>
               <div className='max-w-2xl'>
-                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Construyamos juntos</span>
+                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Empezá hoy</span>
                 <h2 className='text-white title uppercase leading-[0.9] mt-3' style={{ fontSize: 'clamp(2rem, 4.5vw, 5.5rem)' }}>
-                  Tu sistema te está<br />esperando
+                  Tu próximo nivel de<br />crecimiento empieza acá.
                 </h2>
+                <p className='text-white/70 text-sm md:text-base leading-relaxed mt-5 max-w-md'>
+                  Analizamos tu negocio, identificamos oportunidades y diseñamos un sistema preparado para crecer.
+                </p>
               </div>
 
               <a
                 href='#contacto'
                 className='group inline-flex items-center gap-3 bg-[#A855F7] text-black font-semibold py-4 px-8 rounded-full hover:bg-white transition-all duration-300 w-fit shrink-0 shadow-lg shadow-[#A855F7]/20 hover:shadow-[#A855F7]/0'
               >
-                <span>Empezá hoy</span>
+                <span>Agendá un diagnóstico</span>
                 <ArrowRight className='w-4 h-4 transition-transform group-hover:translate-x-1' strokeWidth={2.5} />
               </a>
             </div>

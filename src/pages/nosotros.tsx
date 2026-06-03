@@ -39,10 +39,10 @@ const equipo = [
 ]
 
 const stats = [
-  { num: '5', label: 'Años activos' },
-  { num: '+50', label: 'Empresas' },
-  { num: '12', label: 'Equipo' },
-  { num: '3', label: 'Países' },
+  { num: '+100', label: 'Empresas acompañadas' },
+  { num: '5', label: 'Años construyendo sistemas de crecimiento' },
+  { num: '+30', label: 'Proyectos activos' },
+  { num: 'Perú · LATAM', label: 'Operación regional' },
 ]
 
 export const NosotrosPage = () => {
@@ -54,12 +54,12 @@ export const NosotrosPage = () => {
         {/* ========== HERO ========== */}
         <PageHero
           ghostText='NOSOTROS'
-          eyebrowLeft='El equipo · Bolivia'
-          eyebrowRight='2025 — Quimera Group'
+          eyebrowLeft='Detrás de Quimera'
+          eyebrowRight='2026 — Quimera Group'
           titleLine1='Detrás de cada'
           titleLine2='marca que escala'
           video={{ src: ttecnologicoVideo, label: 'EL EQUIPO' }}
-          subtitle={'Somos un equipo de marketers, diseñadores y devs\nobsesionados con que tu negocio funcione mejor.'}
+          subtitle={'Estrategia, marketing y tecnología trabajando juntos\npara construir sistemas de crecimiento.'}
           ctaText='Hablá con el equipo'
           ctaHref='#contacto'
           marqueeItems={['Equipo', 'Marketing', 'Desarrollo', 'Diseño', 'Estrategia', 'Automatización', 'IA']}
@@ -84,7 +84,7 @@ export const NosotrosPage = () => {
               Las personas detrás<br />del <span className='text-[#A855F7]'>sistema</span>.
             </h2>
             <p className='text-white/60 text-base max-w-xl leading-relaxed'>
-              Marketers, diseñadores, devs y estrategas que se obsesionan con cada detalle hasta que el resultado se mide en clientes y ventas.
+              Marketing, estrategia, diseño y tecnología que se alinean con un solo objetivo: generar resultados.
             </p>
           </motion.div>
 
@@ -171,15 +171,17 @@ export const NosotrosPage = () => {
           >
             <div className='flex items-center gap-3'>
               <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-              <span className='text-white/50 text-xs tracking-[0.3em] uppercase'>Trayectoria</span>
+              <span className='text-white/50 text-xs tracking-[0.3em] uppercase'>Nuestra trayectoria</span>
             </div>
             <h2 className='text-white title uppercase leading-[0.85]' style={{ fontSize: 'clamp(3rem, 7vw, 8rem)' }}>
-              Cinco años<br />construyendo.
+              5 años<br />construyendo sistemas.
             </h2>
           </motion.div>
 
           <div className='grid grid-cols-2 lg:grid-cols-4 border-t border-white/10'>
-            {stats.map((s, i) => (
+            {stats.map((s, i) => {
+              const isText = !/\d/.test(s.num)
+              return (
               <motion.div
                 key={i}
                 className='pt-10 md:pt-12 pb-2 px-4 md:px-8 first:pl-0 flex flex-col gap-6 md:gap-10 border-l border-white/10 first:border-l-0'
@@ -189,12 +191,13 @@ export const NosotrosPage = () => {
                 transition={{ duration: 0.6, delay: i * 0.1 }}
               >
                 <span className='text-white/30 text-[11px] tracking-[0.3em]'>0{i + 1}</span>
-                <h3 className='text-white title leading-[0.85] tabular-nums' style={{ fontSize: 'clamp(4rem, 11vw, 13rem)' }}>
+                <h3 className='text-white title leading-[0.85] tabular-nums' style={{ fontSize: isText ? 'clamp(1.5rem, 3.5vw, 3rem)' : 'clamp(4rem, 11vw, 13rem)' }}>
                   <CountUp value={s.num} delay={i * 0.1} />
                 </h3>
                 <p className='text-white/50 text-xs uppercase tracking-[0.25em] mt-auto'>{s.label}</p>
               </motion.div>
-            ))}
+              )
+            })}
           </div>
         </section>
 
@@ -219,18 +222,21 @@ export const NosotrosPage = () => {
 
             {/* Texto + CTA — apilados en mobile, esquinas opuestas en desktop */}
             <div className='absolute inset-x-0 bottom-0 flex flex-col gap-6 p-6 md:p-14 md:flex-row md:items-end md:justify-between'>
-              <div>
-                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>Contacta con nosotros</span>
+              <div className='max-w-2xl'>
+                <span className='text-white/60 text-xs uppercase tracking-[0.25em]'>El siguiente paso</span>
                 <h2 className='text-white title uppercase leading-[0.9] mt-3' style={{ fontSize: 'clamp(3rem, 7vw, 8rem)' }}>
                   Hablemos<br />de tu sistema
                 </h2>
+                <p className='text-white/70 text-sm md:text-base leading-relaxed mt-5 max-w-md'>
+                  Identifiquemos juntos qué necesita tu negocio para crecer con más estructura, claridad y resultados.
+                </p>
               </div>
 
               <a
                 href='mailto:hola@quimera.com'
                 className='group inline-flex items-center gap-3 bg-[#A855F7] text-black font-semibold py-4 px-8 rounded-full hover:bg-white transition-colors duration-300 w-fit shrink-0'
               >
-                <span>Empezá tu proyecto</span>
+                <span>Agendá un diagnóstico</span>
                 <ArrowUpRight className='w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1' strokeWidth={2.5} />
               </a>
             </div>

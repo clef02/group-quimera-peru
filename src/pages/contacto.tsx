@@ -13,7 +13,7 @@ const methods = [
   {
     icon: Calendar,
     label: 'Agendá una llamada',
-    desc: '15 minutos. Sin compromiso. Te enviamos un plan claro.',
+    desc: '15 minutos para entender tu negocio e identificar oportunidades reales de crecimiento.',
     cta: 'Reservar horario',
     href: 'https://calendly.com',
     accent: true,
@@ -39,7 +39,7 @@ const methods = [
 const pasos = [
   { num: '01', title: 'Te respondemos', desc: 'En menos de 24 horas hábiles, sin importar el canal.' },
   { num: '02', title: 'Agendamos llamada', desc: '15 minutos para entender tu negocio y qué necesitás.' },
-  { num: '03', title: 'Recibís un plan', desc: 'Plan estratégico claro con alcance, tiempos y precio.' },
+  { num: '03', title: 'Recibes un plan', desc: 'Plan estratégico claro con alcance, tiempos y precio.' },
 ]
 
 export const ContactoPage = () => {
@@ -151,7 +151,7 @@ export const ContactoPage = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <span className='w-2 h-2 rounded-full bg-[#A855F7] animate-pulse'></span>
-            <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Contacto · Bolivia</span>
+            <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Contacto · Perú</span>
           </motion.div>
 
           {/* Spacer flexible — empuja el contenido abajo */}
@@ -174,11 +174,11 @@ export const ContactoPage = () => {
 
             <div className='flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mt-2'>
               <p className='text-white/70 text-base max-w-md leading-relaxed'>
-                Tenés tres formas de empezar. Elegí la que más te convenga. Respondemos en menos de 24hs.
+                Cuéntanos dónde estás hoy y te mostraremos el camino más claro para crecer.
               </p>
               <div className='flex items-center gap-2 text-white/40 text-[11px] tracking-[0.3em] uppercase'>
                 <Clock className='w-3 h-3' />
-                <span>Lun a Vie · 9 a 19hs (BOT)</span>
+                <span>Lun a Vie · 09:00 a 17:00 (PET)</span>
               </div>
             </div>
           </motion.div>
@@ -256,13 +256,13 @@ export const ContactoPage = () => {
               <div className='flex flex-col gap-6'>
                 <div className='flex items-center gap-3'>
                   <span className='w-2 h-2 rounded-full bg-[#A855F7]'></span>
-                  <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>O contanos tu caso</span>
+                  <span className='text-white/50 text-[11px] tracking-[0.3em] uppercase'>Diagnóstico inicial</span>
                 </div>
                 <h2 className='text-white title uppercase leading-[0.9]' style={{ fontSize: 'clamp(2rem, 3.5vw, 3.5rem)' }}>
-                  Envianos un mensaje<span className='text-[#A855F7]'>.</span>
+                  Cuéntanos tu caso<span className='text-[#A855F7]'>.</span>
                 </h2>
                 <p className='text-white/60 text-base leading-relaxed'>
-                  Si preferís contarnos los detalles antes de la llamada, completá el formulario y armamos un diagnóstico inicial.
+                  Comparte información sobre tu negocio, objetivos y desafíos. Revisaremos tu caso antes de la reunión para llegar con recomendaciones más precisas.
                 </p>
               </div>
 

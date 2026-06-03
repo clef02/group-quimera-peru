@@ -16,10 +16,13 @@ export const FooterHome = () => {
                 {/* Izquierda - Info contacto */}
                 <div className="flex flex-col gap-1 text-white">
                     <span className="title font-bold text-lg">Quimera Group S.A.</span>
-                    <span className="text-white/80">Bolivia</span>
+                    <span className="text-white/80">Lima, Perú</span>
                     <a href="mailto:hola@quimera.com" className="text-white/80 hover:text-[#A855F7] transition-colors w-fit">
                         hola@quimera.com
                     </a>
+                    <p className="text-white/50 text-sm leading-relaxed max-w-md mt-4">
+                        Consultoría de crecimiento, marketing digital, automatización, inteligencia artificial, desarrollo web y sistemas comerciales para empresas en Perú y LATAM.
+                    </p>
                 </div>
 
                 {/* Derecha - Menú + redes */}
